@@ -140,3 +140,8 @@ def test_render_env_and_shell_exports_quote_values() -> None:
         "export QUOTE='it'\"'\"'s ok'\n"
         "export WITH_SPACE='hello world'\n"
     )
+
+
+def test_default_base_url_is_generic_localhost(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.delenv("INFISICAL_BASE_URL", raising=False)
+    assert InfisicalSettings.from_env().base_url == "http://localhost:8080"

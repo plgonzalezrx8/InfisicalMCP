@@ -2,10 +2,10 @@
 
 FastMCP server for managing a self-hosted Infisical instance from an agent.
 
-Default base URL:
+Default base URL (override with `INFISICAL_BASE_URL` for your instance):
 
 ```text
-https://infisical-bfi.blueforceinnovations.com
+http://localhost:8080
 ```
 
 ## What It Exposes

@@ -48,7 +48,7 @@ class InfisicalSettings:
         return cls(
             base_url=os.getenv(
                 "INFISICAL_BASE_URL",
-                "https://infisical-bfi.blueforceinnovations.com",
+                "http://localhost:8080",
             ),
             token=token,
             client_id=_empty_to_none(os.getenv("INFISICAL_CLIENT_ID")),
