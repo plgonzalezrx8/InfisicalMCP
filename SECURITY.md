@@ -8,6 +8,7 @@ environment as sensitive.
 - Do not commit `.env`, access tokens, client secrets, rendered `.env` files, or
   shell export output.
 - Use `.env.example` as the only committed environment template.
+- Do not hardcode private deployment domains or internal hostnames as default URLs in code, compose files, or examples.
 - Prefer Infisical Machine Identity credentials scoped to the minimum projects
   and environments the agent needs.
 - Rotate credentials immediately if a local `.env` or rendered secret file is

@@ -3,7 +3,7 @@ services:
     build: .
     image: infisical-mcp:local
     environment:
-      INFISICAL_BASE_URL: ${INFISICAL_BASE_URL:-https://infisical-bfi.blueforceinnovations.com}
+      INFISICAL_BASE_URL: ${INFISICAL_BASE_URL:-http://localhost:8080}
       INFISICAL_TOKEN: ${INFISICAL_TOKEN:-}
       INFISICAL_API_KEY: ${INFISICAL_API_KEY:-}
       INFISICAL_CLIENT_ID: ${INFISICAL_CLIENT_ID:-}
